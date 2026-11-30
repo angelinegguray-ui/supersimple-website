@@ -32,8 +32,47 @@
                 <h2>Thank you for visiting!</h2>
                 <p> I hope you are satisfied</p>
                 <p> see you next time!</p>
-            </section>
-            <button>Click Me!</button>
+                
+            <button onclick="sparkle()">Click Me!</button>
+<div id="sparkles"></div>
+
+<script>
+function sparkle(){
+    const sparkles = document.getElementById("sparkles");
+    for(let i = 0; i < 12; i++){
+        const star = document.createElement("span");
+        star.textContent = "✨";
+        star.style.left = Math.random() * 100 + "%";
+        star.style.animation = "spark 0.8s ease-out forwards";
+        sparkles.appendChild(star);
+        setTimeout(() => star.remove(), 800);
+    }
+}
+</script>
+
+<style>
+#sparkles{
+    position: relative;
+}
+#sparkles span{
+    position: absolute;
+    font-size: 24px;
+}
+@keyframes spark{
+    0%{
+        opacity: 1;
+        transform: translateY(0) scale(1);
+    }
+    100%{
+        opacity: 0;
+        transform: translateY(-60px) scale(1.5);
+    }
+}
+button {
+    cursor: pointer;
+}
+</style>
+    </section>
     </main>
        
     
