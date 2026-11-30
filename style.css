@@ -1,0 +1,179 @@
+/*General Design*/
+* {
+    box-sizing: border-box;
+}
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background-color: hsl(255, 62%, 72%);
+    color: #333044;
+}
+header {
+    background: color #35205c;
+    color: white;
+    text-align: center;
+    padding: 30px;
+}
+header h1 {
+    margin-bottom: 10px;
+}
+nav {
+    background-color: #e6e0f3;
+    text-align: center;
+    padding: 15px;
+}
+nav a {
+    color: #35205c;
+    text-decoration: none;
+    margin: 20px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+nav a:hover {
+    color: #8b6bb5;
+}
+main {
+    background-color: white;
+    margin: 30px auto;
+    padding: 30px;
+    width: 75%;
+    max-width: 900px;
+    border-radius: 12px;
+    box-shadow: 0 3px 12px rgba(53, 32, 92, 0.10);
+}
+section {
+    background-color: #f8f6fc;
+    padding: 20px;
+    margin-bottom: 20px;
+    border-left: 4px solid #7656a8;
+    border-radius: 8px;
+}
+h2 {
+    color: #503478;
+    border-bottom: 2px solid #d9d0f2;
+    padding-bottom: 8px;
+}
+.profile-card {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+    background-color: #e6e0f3;
+    padding: 20px;
+    border-radius: 10px;
+}
+.profile-image img {
+    width: 130px;
+    height: 130px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 4px solid #7656a8;
+}
+.profile-info h1 {
+    color: #35205c;
+    margin-bottom: 10px;
+}
+.profile-info p {
+    margin: 8px 0;
+}
+ul {
+    line-height: 2;
+}
+
+li::marker {
+    color: #7656a8;
+}
+button {
+    background-color: #7656a8;
+    color: white;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+button:hover {
+    background-color: #35205c;
+}
+footer {
+    background-color: #35205c;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+@media (max-width: 600px) {
+    main {
+        width: 90%;
+    }
+
+    nav a {
+        margin: 8px;
+        display: inline-block;
+    }
+}
+#sparkles{
+    position: relative;
+}
+#sparkles span{
+    position: absolute;
+    font-size: 24px;
+}
+@keyframes spark{
+    0%{
+        opacity: 1;
+        transform: translateY(0) scale(1);
+    }
+    100%{
+        opacity: 0;
+        transform: translateY(-60px) scale(1.5);
+    }
+}
+section {
+  border: 2px solid #8a2be2;
+  box-shadow: 0 0 8px #8a2be2, 0 0 16px #8a2be2, 0 0 24px #8a2be2;
+  animation: blinkGlow 1.2s infinite;
+}
+
+@keyframes blinkGlow {
+  0%, 100% {
+    box-shadow: 0 0 8px #8a2be2, 0 0 16px #8a2be2, 0 0 24px #8a2be2;
+    border-color: #8a2be2;
+  }
+
+  50% {
+    box-shadow: 0 0 4px #8a2be2, 0 0 8px #8a2be2, 0 0 12px #8a2be2;
+    border-color: #b76eff;
+  }
+}
+
+.home,
+.about,
+.contact {
+  position: relative;
+  cursor: pointer;
+}
+
+.home::after,
+.about::after,
+.contact::after {
+  content: "";
+  position: absolute;
+  bottom: -2px;
+  left: 0;
+  width: 100%;
+  height: 2px;
+  background-color: #8a2be2;
+  box-shadow: 0 0 8px #8a2be2, 0 0 16px #8a2be2;
+  animation: blinkLine 1.2s infinite;
+}
+
+@keyframes blinkLine {
+  0%, 100% {
+    background-color: #8a2be2;
+    box-shadow: 0 0 8px #8a2be2, 0 0 16px #8a2be2, 0 0 24px #8a2be2;
+  }
+
+  50% {
+    background-color: #b76eff;
+    box-shadow: 0 0 4px #8a2be2, 0 0 8px #8a2be2, 0 0 12px #8a2be2;
+  }
+}

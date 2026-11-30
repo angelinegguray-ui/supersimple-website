@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Home</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+     <header>
+        <h1>Welcome to My Webpage</h1>
+        <p>Hello I am learning CSS and HTML</p>
+    </header>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+
+    <main>
+        <section>
+        <h1>HELLO!</h1>
+        <p>Hi, wanna know more about me? just tap about and contact for more information </p>
+        </section>
+        <section>
+        <h1>DONT HESITATE TO VISIT!</h1>
+        <p> Besides, you're already here, so why not!</p>
+        
+        <button onclick="sparkle()">Click Me!</button>
+<div id="sparkles"></div>
+
+<script>
+function sparkle(){
+    const sparkles = document.getElementById("sparkles");
+    for(let i = 0; i < 12; i++){
+        const star = document.createElement("span");
+        star.textContent = "✨";
+        star.style.left = Math.random() * 100 + "%";
+        star.style.animation = "spark 0.8s ease-out forwards";
+        sparkles.appendChild(star);
+        setTimeout(() => star.remove(), 800);
+    }
+}
+</script>
+
+<style>
+#sparkles{
+    position: relative;
+}
+#sparkles span{
+    position: absolute;
+    font-size: 24px;
+}
+@keyframes spark{
+    0%{
+        opacity: 1;
+        transform: translateY(0) scale(1);
+    }
+    100%{
+        opacity: 0;
+        transform: translateY(-60px) scale(1.5);
+    }
+}
+button {
+    cursor: pointer;
+}
+</style>
+    </section>
+    </main>
+    
+    <footer>
+        <p>&copy; 2026 My first Webpage</p>
+    </footer>
+</body>
+</html>
+
+
+
+
+
